@@ -32,20 +32,33 @@ void digit_product() {
     (void)product;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
 extern "C" int verdant_bridge();
-extern "C" void cobalt_thorn();
-extern "C" void frost_bridge();
-extern "C" void still_summit();
-extern "C" void lunar_kite();
+extern "C" void mellow_thorn();
+extern "C" void subtle_meadow();
+extern "C" void lucid_bridge();
 
 int main() {
     balanced_sum();
     average_values();
     sum_pair();
     digit_product();
-    cobalt_thorn();
-    frost_bridge();
-    still_summit();
-    lunar_kite();
+    binomial_small();
+    sum_range();
+    mellow_thorn();
+    subtle_meadow();
+    lucid_bridge();
     return verdant_bridge();
 }
