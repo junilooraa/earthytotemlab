@@ -45,10 +45,26 @@ void sum_range() {
     (void)acc;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
 extern "C" int verdant_bridge();
-extern "C" void mellow_thorn();
-extern "C" void subtle_meadow();
-extern "C" void lucid_bridge();
+extern "C" void placid_vale();
+extern "C" void verdant_ember();
+extern "C" void serene_kite();
 
 int main() {
     balanced_sum();
@@ -57,8 +73,10 @@ int main() {
     digit_product();
     binomial_small();
     sum_range();
-    mellow_thorn();
-    subtle_meadow();
-    lucid_bridge();
+    triangular_number();
+    vector_reverse();
+    placid_vale();
+    verdant_ember();
+    serene_kite();
     return verdant_bridge();
 }
